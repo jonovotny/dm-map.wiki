@@ -8,8 +8,8 @@ External code needed to build the map webpage is downloaded via npm automaticall
 
 After installing npm, fork and check out the [example project "dm-map"](https://github.com/jonovotny/dm-map). The example includes some dummy images as stand in for maps, though I would recommend to not store image files (especially ones that you do not hold the copyright of) in public git repositories. Enter the checked out dm-map directory and initialize the npm environment by running:
 
-`cd dm-map
-npm install`
+    cd dm-map
+    npm install
 
 You can then start a local test server of the map by running `npm start` and opening [http://localhost:5173/](http://localhost:5173/) in your web browser.
 
