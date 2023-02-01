@@ -1,4 +1,4 @@
-This Wiki aims to provide step by step explanations on how to use the various features of [OpenLayers](https://openlayers.org/) (v7.2.2) to create a Google Maps-like combination of fantasy game maps. Some JavaScript knowledge will be required to adapt to code to your specific campaign.
+This Wiki provides step by step explanations on how to use the various features of [OpenLayers](https://openlayers.org/) (v7.2.2) to create a Google Maps-like combination of fantasy game maps. Some JavaScript knowledge will be required to adapt to code to your specific campaign.
 
 # What is this all about?
 
@@ -10,12 +10,16 @@ Many of us have used Google Maps, Open Layers or one of the other online map sys
 
 In a fantasy game setting this kind of data is of course (usually?) not available. Most often there will be an incomplete world map (leaving some space on the edges for the occasional unknown continent), maybe an overview map of your current country, and detailed layouts of cities and other important locations. Within each level of maps one might want to mark specific areas and points of interest.
 
-Fortunately, opensource implementations of mapping software has become more inclusive to un-tiled images sources and custom coordinate systems (i.e. one that don't rely on our globes latitude and longitude). This project aims to give an example on how to use [OpenLayers](https://openlayers.org/) to:
+***
+
+Fortunately, opensource implementations of mapping software have become more inclusive to un-tiled images sources and custom coordinate systems (i.e. one that don't rely on our globes latitude and longitude). This project aims to give an example on how to use [OpenLayers](https://openlayers.org/) to :
 
 * Combine multiple map images into a zoomable map that preserves their relative scales
 * Add controls to manage the visibility of individual maps
 * Create vector labels for geographic features like mountain ranges and cities
-* Add popups to some of these features that might add additional informations.
+* Add popups to some of these features that might add additional information.
+* Provide a distance measuring tool on the embedded maps.
+* Combine all this into a static webpage to support simple webhosting solutions.
 
 # Prerequisites / Setup
 
