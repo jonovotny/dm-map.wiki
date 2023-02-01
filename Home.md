@@ -2,7 +2,9 @@ This Wiki aims to provide step by step explanations on how to use the various fe
 
 # What is this all about?
 
-Many of us have used Google Maps, Open Layers or one of the other online map systems out there that allow you to seamlessly zoom from a world map to a map of your country, and down to the streets of your neighborhood.  <img src="https://jonovotny.github.io/images/tiles-pyramid.png" width="262px" height="271px" align="right"/>
+<img src="https://jonovotny.github.io/images/tiles-pyramid.png" width="262px" height="271px" align="right"/>
+
+Many of us have used Google Maps, Open Layers or one of the other online map systems out there that allow you to seamlessly zoom from a world map to a map of your country, and down to the streets of your neighborhood. At every zoom level, new details are added that would have been too small to show in the previous overview map. Mapping services typically use tile pyramids to represent this map information, where each zoom layer has 4 times as many tiles as the previous one, which effectively doubles the maps scale. Starting with a single worldmap tile a level 0, level 1 has 4 tiles, level 2 has 12, ..., level n has 4 to the power of n tiles. This tiling approach is useful if you have detailed maps covering the entire globe for every single zoom level and the storage capacity to store all these tiles. If you want to zoom from a worldmap down to street level you would need around 13 zoomlevels and about 67 million tiles to cover the lowest level.  
 
 # Prerequisites / Setup
 
