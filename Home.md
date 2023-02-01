@@ -2,7 +2,7 @@ This Wiki aims to provide step by step explanations on how to use the various fe
 
 # What is this all about?
 
-Many of us have used Google Maps, Open Layers or one of the other online map systems out there that allow you to seamlessly zoom from a world map to a map of your country, and down to the streets of your neighborhood.  <img src="https://jonovotny.github.io/images/tiles-pyramid.png" width="50px" height="50px"/>
+Many of us have used Google Maps, Open Layers or one of the other online map systems out there that allow you to seamlessly zoom from a world map to a map of your country, and down to the streets of your neighborhood.  <img src="https://jonovotny.github.io/images/tiles-pyramid.png" width="262px" height="271px"/>
 
 # Prerequisites / Setup
 
