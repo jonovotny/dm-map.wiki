@@ -6,6 +6,17 @@ This Wiki aims to provide step by step explanations on how to use the various fe
 
 Many of us have used Google Maps, Open Layers or one of the other online map systems out there that allow you to seamlessly zoom from a world map to a map of your country, and down to the streets of your neighborhood. At every zoom level, new details are added that would have been too small to show in the previous overview map. Mapping services typically use tile pyramids to represent this map information, where each zoom layer has 4 times as many tiles as the previous one, which effectively doubles the maps scale. Starting with a single worldmap tile a level 0, level 1 has 4 tiles, level 2 has 12, ..., level n has 4 to the power of n tiles. This tiling approach is useful if you have detailed maps covering the entire globe for every single zoom level and the storage capacity to store all these tiles. If you want to zoom from a worldmap down to street level you would need around 13 zoomlevels and about 67 million tiles to cover the lowest level.  
 
+<img src="https://jonovotny.github.io/images/tiles-pyramid-markers.png" width="262px" height="271px" align="left"/>
+
+In a fantasy game setting this kind of data is of course (usually?) not available. Most often there will be an incomplete world map (leaving some space on the edges for the occasional unknown continent), maybe an overview map of your current country, and detailed layouts of cities and other important locations. Within each level of maps one might want to mark specific areas and points of interest.
+
+Fortunately, opensource implementations of mapping software has become more inclusive to un-tiled images sources and custom coordinate systems (i.e. one that don't rely on our globes latitude and longitude). This project aims to give an example on how to use [OpenLayers](https://openlayers.org/) to:
+
+* Combine multiple map images into a zoomable map that preserves their relative scales
+* Add controls to manage the visibility of individual maps
+* Create vector labels for geographic features like mountain ranges and cities
+* Add popups to some of these features that might add additional informations.
+
 # Prerequisites / Setup
 
 Building the map website is done using node.js and specifically the npm software module repository. You will need to install the [npm command-line interface](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) to be able to execute "npm" from the command prompt. This example was built with npm version 8.19.3.
