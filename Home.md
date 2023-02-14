@@ -39,13 +39,16 @@ You can then start a local test server of the map by running `npm start` and ope
 Openlayers expects one map to be the base layer for all other (smaller) detail maps (termed overlay layers). This base layer should usually be the map covering the largest extent. Since you are unlikely to have game maps with latitude/longitude information for a planet model, instead you can use Openlayer's [static image layer](https://openlayers.org/en/latest/examples/static-image.html) using the extent of your base map in pixels as coordinates. Define the extent of your base layer as an array starting with the coordinates of the bottom left corner of your map followed by the coordinates of the top right corner. In most cases you'll want to use \[0, 0, image width, image height\]. (You might want to define wider borders if some of your overlay maps extend beyond the base layer). With the extent set, initialize a base map projection:
 
 ```
-const extent = [0, 0, 4763, 3411];
+const baseExtent = [0, 0, 4763, 3411];
 const projection = new Projection({
-  code: 'xkcd-image',
+  code: 'map-image',
   units: 'pixels',
-  extent: extent,
+  extent: baseExtent,
+  metersPerUnit: 1287.473
 });
 ```
+
+With this initialization we can also define the correct scale of the map for advanced features like measurement tools and dynamic scale bars. Measure a known distance on the map in meters, ideally a horizontal scale, and divide it by the distance in pixels to find the corresponding metersPerUnit value. In our example the printed map scale defined 120 miles (193121 meters) as 150 pixels, leading to a value of 1287.473 m/px. 
 
 # Adding Detail Layers
 
